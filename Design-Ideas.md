@@ -8,3 +8,9 @@
     - http://tympanus.net/Development/AnimatedGridLayout/index2.html
 - Quickly Browsing
     - http://tympanus.net/Blueprints/GridGallery/
+
+- Dialog Box
+    -http://tympanus.net/Development/DialogEffects/cathy.html
+
+- Text Effects (Yoko)
+   -http://tympanus.net/Development/TextInputEffects/
